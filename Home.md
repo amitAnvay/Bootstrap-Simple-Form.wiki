@@ -1,1 +1,1 @@
-[Site URL](http://htmlpreview.github.io/?https://github.com/amitAnvay/Bootstrap-Simple-Form/blob/master/index.html)
+[Bootstrap-Form-URL](https://rawgit.com/amitAnvay/Bootstrap-Simple-Form/master/index.html)
